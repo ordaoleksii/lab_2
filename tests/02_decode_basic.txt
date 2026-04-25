@@ -1,0 +1,3 @@
+DECODE
+1 2 3
+GYOHW
