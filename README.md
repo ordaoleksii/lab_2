@@ -1,7 +1,5 @@
 # Enigma Machine — Encryption / Decryption
 
-> **CodinGame** · Easy · Encryption/Decryption of Enigma Machine
-
 Реалізація шифрування/дешифрування машини Enigma мовою Python.  
 Задача демонструє два фундаментальні криптографічні примітиви: **перестановку** та **заміну**.
 
